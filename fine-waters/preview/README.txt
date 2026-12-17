@@ -1,0 +1,1 @@
+FINE WATERS standalone preview. Open index.html. All local photos are embedded inside each HTML page, so images remain visible when opening a single preview file. The complete Next.js source is in the parent folder.
